@@ -3,7 +3,7 @@
   <img alt="GitHub Stats" height="150px" src="./profile/stats.svg?v=2c5ba0a630d9" />
 </p>
 
-[![GitHub Trophy](./profile/trophy.svg?v=f80e1c33b864)](https://github.com/soulteary/github-profile-trophy)
+[![GitHub Trophy](./profile/trophy.svg?v=9c876dbb25cc)](https://github.com/soulteary/github-profile-trophy)
 
 <!-- Profile SVG cards are updated daily; image URLs are versioned automatically to avoid stale GitHub caches. -->
 
