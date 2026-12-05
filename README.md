@@ -1,9 +1,9 @@
 <p align="left">
   <img alt="Top Languages" height="150px" src="./profile/top-langs.svg?v=2de03e650fca" />
-  <img alt="GitHub Stats" height="150px" src="./profile/stats.svg?v=ef55e31af644" />
+  <img alt="GitHub Stats" height="150px" src="./profile/stats.svg?v=5570de99e8fa" />
 </p>
 
-[![GitHub Trophy](./profile/trophy.svg?v=b935f5ebda71)](https://github.com/soulteary/github-profile-trophy)
+[![GitHub Trophy](./profile/trophy.svg?v=5c8550d35a04)](https://github.com/soulteary/github-profile-trophy)
 
 <!-- Profile SVG cards are updated daily; image URLs are versioned automatically to avoid stale GitHub caches. -->
 
